@@ -1,0 +1,1804 @@
+{
+  "generated_at": "2026-12-13T11:03:37",
+  "python": "3.14.10",
+  "platform": "Linux-7.3.6-100.fc43.x86_64-x86_64-with-glibc2.42",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "lightgbm": "4.7.0",
+    "opencv-python-headless": "5.1.0",
+    "joblib": "1.6.0"
+  },
+  "feature_version": 1,
+  "selection": {
+    "limit": 250,
+    "seed": 42,
+    "max_duration": 60.0
+  },
+  "cache": {
+    "rows": 7234,
+    "videos": 250,
+    "people": 130,
+    "positive_videos": 125,
+    "negative_videos": 125,
+    "positive_seconds": 982,
+    "negative_seconds": 6252
+  },
+  "split": {
+    "method": "GroupShuffleSplit by person",
+    "test_size": 0.2,
+    "seed": 42,
+    "train_rows": 5724,
+    "train_videos": 198,
+    "train_people": 104,
+    "val_rows": 1510,
+    "val_videos": 52,
+    "val_people": 26,
+    "val_positive_seconds": 186
+  },
+  "model": {
+    "type": "LGBMClassifier",
+    "n_estimators": 200,
+    "learning_rate": 0.04,
+    "num_leaves": 4,
+    "min_child_samples": 100,
+    "class_weight": "balanced",
+    "threshold": 0.55,
+    "min_len": 2,
+    "smoothing_window": 3
+  },
+  "videos": [
+    {
+      "id": "003cc77f",
+      "person": "0812c9",
+      "duration": 32.0,
+      "label": 1,
+      "seconds": 32
+    },
+    {
+      "id": "00fd316e",
+      "person": "420110",
+      "duration": 46.791667,
+      "label": 1,
+      "seconds": 47
+    },
+    {
+      "id": "0176933a",
+      "person": "e2cc71",
+      "duration": 11.333008,
+      "label": 1,
+      "seconds": 12
+    },
+    {
+      "id": "017f6d20",
+      "person": "770fee",
+      "duration": 46.0,
+      "label": 1,
+      "seconds": 46
+    },
+    {
+      "id": "01f1430c",
+      "person": "d88b91",
+      "duration": 44.0,
+      "label": 0,
+      "seconds": 44
+    },
+    {
+      "id": "03bef80c",
+      "person": "092002",
+      "duration": 44.541667,
+      "label": 1,
+      "seconds": 45
+    },
+    {
+      "id": "03c3dcf9",
+      "person": "5b2f02",
+      "duration": 18.0,
+      "label": 0,
+      "seconds": 18
+    },
+    {
+      "id": "0760e68a",
+      "person": "9762ef",
+      "duration": 39.0,
+      "label": 0,
+      "seconds": 39
+    },
+    {
+      "id": "07fe1f44",
+      "person": "4d2587",
+      "duration": 3.0,
+      "label": 0,
+      "seconds": 3
+    },
+    {
+      "id": "0827be7e",
+      "person": "cc284c",
+      "duration": 30.375,
+      "label": 0,
+      "seconds": 31
+    },
+    {
+      "id": "09258d91",
+      "person": "16ac77",
+      "duration": 18.0,
+      "label": 0,
+      "seconds": 18
+    },
+    {
+      "id": "0a22dc74",
+      "person": "5e41cb",
+      "duration": 18.0,
+      "label": 0,
+      "seconds": 18
+    },
+    {
+      "id": "0c204cc3",
+      "person": "a5363c",
+      "duration": 11.666667,
+      "label": 0,
+      "seconds": 12
+    },
+    {
+      "id": "0cc85b31",
+      "person": "bd8d13",
+      "duration": 4.208,
+      "label": 1,
+      "seconds": 5
+    },
+    {
+      "id": "0ceea857",
+      "person": "4d2587",
+      "duration": 25.0,
+      "label": 0,
+      "seconds": 25
+    },
+    {
+      "id": "0dc4e864",
+      "person": "7cd310",
+      "duration": 31.0,
+      "label": 1,
+      "seconds": 31
+    },
+    {
+      "id": "0f70c1da",
+      "person": "e9c413",
+      "duration": 52.208008,
+      "label": 0,
+      "seconds": 53
+    },
+    {
+      "id": "108d93a8",
+      "person": "d243b8",
+      "duration": 26.0,
+      "label": 1,
+      "seconds": 26
+    },
+    {
+      "id": "11c559de",
+      "person": "870a3c",
+      "duration": 5.0,
+      "label": 1,
+      "seconds": 5
+    },
+    {
+      "id": "12eab603",
+      "person": "d243b8",
+      "duration": 40.0,
+      "label": 1,
+      "seconds": 40
+    },
+    {
+      "id": "136b246d",
+      "person": "1e2da0",
+      "duration": 26.291667,
+      "label": 1,
+      "seconds": 27
+    },
+    {
+      "id": "13a38db9",
+      "person": "920c33",
+      "duration": 14.0,
+      "label": 0,
+      "seconds": 14
+    },
+    {
+      "id": "13d25143",
+      "person": "011175",
+      "duration": 24.375,
+      "label": 1,
+      "seconds": 25
+    },
+    {
+      "id": "1688a92c",
+      "person": "a37c3f",
+      "duration": 16.0,
+      "label": 1,
+      "seconds": 16
+    },
+    {
+      "id": "17001e18",
+      "person": "95a777",
+      "duration": 25.0,
+      "label": 1,
+      "seconds": 25
+    },
+    {
+      "id": "18288eb6",
+      "person": "dcbcf1",
+      "duration": 4.459,
+      "label": 0,
+      "seconds": 5
+    },
+    {
+      "id": "18edf43c",
+      "person": "9f0ea9",
+      "duration": 10.833333,
+      "label": 1,
+      "seconds": 11
+    },
+    {
+      "id": "1bb985ba",
+      "person": "47fd15",
+      "duration": 11.0,
+      "label": 0,
+      "seconds": 11
+    },
+    {
+      "id": "1c3db051",
+      "person": "0812c9",
+      "duration": 23.0,
+      "label": 1,
+      "seconds": 23
+    },
+    {
+      "id": "1cc1d050",
+      "person": "421de1",
+      "duration": 53.0,
+      "label": 1,
+      "seconds": 53
+    },
+    {
+      "id": "1cdfc68f",
+      "person": "f8ab1c",
+      "duration": 22.0,
+      "label": 1,
+      "seconds": 22
+    },
+    {
+      "id": "1d5c0a76",
+      "person": "a0b2d8",
+      "duration": 48.875,
+      "label": 1,
+      "seconds": 49
+    },
+    {
+      "id": "1e9071c0",
+      "person": "113b21",
+      "duration": 52.167,
+      "label": 1,
+      "seconds": 53
+    },
+    {
+      "id": "20ab200e",
+      "person": "144548",
+      "duration": 34.0,
+      "label": 1,
+      "seconds": 34
+    },
+    {
+      "id": "227015c4",
+      "person": "30ee73",
+      "duration": 23.208,
+      "label": 0,
+      "seconds": 24
+    },
+    {
+      "id": "22cff697",
+      "person": "f5be52",
+      "duration": 38.125,
+      "label": 0,
+      "seconds": 39
+    },
+    {
+      "id": "23618319",
+      "person": "a20d4b",
+      "duration": 43.0,
+      "label": 0,
+      "seconds": 43
+    },
+    {
+      "id": "24664438",
+      "person": "8fdd3d",
+      "duration": 19.0,
+      "label": 0,
+      "seconds": 19
+    },
+    {
+      "id": "258fc57f",
+      "person": "15b51b",
+      "duration": 40.0,
+      "label": 1,
+      "seconds": 40
+    },
+    {
+      "id": "266633fd",
+      "person": "1b1165",
+      "duration": 30.0,
+      "label": 1,
+      "seconds": 30
+    },
+    {
+      "id": "26a25911",
+      "person": "95a777",
+      "duration": 23.0,
+      "label": 0,
+      "seconds": 23
+    },
+    {
+      "id": "27488f8a",
+      "person": "b4045f",
+      "duration": 10.792,
+      "label": 0,
+      "seconds": 11
+    },
+    {
+      "id": "27ee4016",
+      "person": "6e8992",
+      "duration": 16.0,
+      "label": 0,
+      "seconds": 16
+    },
+    {
+      "id": "297e6add",
+      "person": "e9c413",
+      "duration": 35.583333,
+      "label": 0,
+      "seconds": 36
+    },
+    {
+      "id": "2abfe9a1",
+      "person": "fa979e",
+      "duration": 31.0,
+      "label": 0,
+      "seconds": 31
+    },
+    {
+      "id": "2baadbdb",
+      "person": "e32d39",
+      "duration": 36.0,
+      "label": 1,
+      "seconds": 36
+    },
+    {
+      "id": "2bd8ac10",
+      "person": "6e8992",
+      "duration": 43.0,
+      "label": 1,
+      "seconds": 43
+    },
+    {
+      "id": "2be85e7c",
+      "person": "718d4c",
+      "duration": 25.0,
+      "label": 1,
+      "seconds": 25
+    },
+    {
+      "id": "2c6c31a2",
+      "person": "26bcd4",
+      "duration": 39.0,
+      "label": 1,
+      "seconds": 39
+    },
+    {
+      "id": "2ce7961e",
+      "person": "a5363c",
+      "duration": 16.5,
+      "label": 1,
+      "seconds": 17
+    },
+    {
+      "id": "2e32e8c8",
+      "person": "76e5df",
+      "duration": 35.0,
+      "label": 1,
+      "seconds": 35
+    },
+    {
+      "id": "2e9df252",
+      "person": "516384",
+      "duration": 54.625,
+      "label": 1,
+      "seconds": 55
+    },
+    {
+      "id": "2ed9dd85",
+      "person": "26bcd4",
+      "duration": 43.0,
+      "label": 1,
+      "seconds": 43
+    },
+    {
+      "id": "2fa800da",
+      "person": "a5363c",
+      "duration": 37.083008,
+      "label": 1,
+      "seconds": 38
+    },
+    {
+      "id": "302506ff",
+      "person": "522979",
+      "duration": 31.0,
+      "label": 0,
+      "seconds": 31
+    },
+    {
+      "id": "312cff39",
+      "person": "21d831",
+      "duration": 17.0,
+      "label": 1,
+      "seconds": 17
+    },
+    {
+      "id": "314570a7",
+      "person": "dd5543",
+      "duration": 52.333008,
+      "label": 0,
+      "seconds": 53
+    },
+    {
+      "id": "3348ab57",
+      "person": "9c2e11",
+      "duration": 15.0,
+      "label": 1,
+      "seconds": 15
+    },
+    {
+      "id": "347fe56c",
+      "person": "aaed87",
+      "duration": 26.0,
+      "label": 0,
+      "seconds": 26
+    },
+    {
+      "id": "348f087c",
+      "person": "d243b8",
+      "duration": 18.0,
+      "label": 1,
+      "seconds": 18
+    },
+    {
+      "id": "357b223f",
+      "person": "70feea",
+      "duration": 54.5,
+      "label": 1,
+      "seconds": 55
+    },
+    {
+      "id": "35fa86de",
+      "person": "21d831",
+      "duration": 34.833008,
+      "label": 1,
+      "seconds": 35
+    },
+    {
+      "id": "361d8452",
+      "person": "29b569",
+      "duration": 14.0,
+      "label": 1,
+      "seconds": 14
+    },
+    {
+      "id": "36ede1ff",
+      "person": "b9c3a3",
+      "duration": 49.0,
+      "label": 0,
+      "seconds": 49
+    },
+    {
+      "id": "36f78052",
+      "person": "aaed87",
+      "duration": 12.0,
+      "label": 0,
+      "seconds": 12
+    },
+    {
+      "id": "3770a2f9",
+      "person": "f91e1a",
+      "duration": 45.0,
+      "label": 1,
+      "seconds": 45
+    },
+    {
+      "id": "3831fc0e",
+      "person": "63a299",
+      "duration": 38.416667,
+      "label": 1,
+      "seconds": 39
+    },
+    {
+      "id": "39ce417b",
+      "person": "29b569",
+      "duration": 15.0,
+      "label": 0,
+      "seconds": 15
+    },
+    {
+      "id": "3a0cf57b",
+      "person": "338aa8",
+      "duration": 42.0,
+      "label": 0,
+      "seconds": 42
+    },
+    {
+      "id": "3b7fca64",
+      "person": "1b1165",
+      "duration": 40.0,
+      "label": 1,
+      "seconds": 40
+    },
+    {
+      "id": "3c8e78ce",
+      "person": "f23088",
+      "duration": 14.083333,
+      "label": 1,
+      "seconds": 15
+    },
+    {
+      "id": "3cbf1fb8",
+      "person": "a5363c",
+      "duration": 21.125,
+      "label": 1,
+      "seconds": 22
+    },
+    {
+      "id": "3cce020c",
+      "person": "d243b8",
+      "duration": 42.083333,
+      "label": 1,
+      "seconds": 43
+    },
+    {
+      "id": "3d3cf71d",
+      "person": "7722a0",
+      "duration": 53.583,
+      "label": 1,
+      "seconds": 54
+    },
+    {
+      "id": "3e66a3a4",
+      "person": "d38004",
+      "duration": 27.25,
+      "label": 0,
+      "seconds": 28
+    },
+    {
+      "id": "40ccdf0e",
+      "person": "7a4891",
+      "duration": 60.0,
+      "label": 1,
+      "seconds": 60
+    },
+    {
+      "id": "41ab447a",
+      "person": "6d7857",
+      "duration": 8.416667,
+      "label": 0,
+      "seconds": 9
+    },
+    {
+      "id": "429fb7bc",
+      "person": "ab3772",
+      "duration": 18.583984,
+      "label": 0,
+      "seconds": 19
+    },
+    {
+      "id": "433e8226",
+      "person": "718d4c",
+      "duration": 30.0,
+      "label": 1,
+      "seconds": 30
+    },
+    {
+      "id": "447cd917",
+      "person": "4d2587",
+      "duration": 2.0,
+      "label": 1,
+      "seconds": 2
+    },
+    {
+      "id": "45737301",
+      "person": "0343ed",
+      "duration": 53.25,
+      "label": 0,
+      "seconds": 54
+    },
+    {
+      "id": "465c1b8f",
+      "person": "50b127",
+      "duration": 26.833333,
+      "label": 1,
+      "seconds": 27
+    },
+    {
+      "id": "48be8e09",
+      "person": "424737",
+      "duration": 44.458008,
+      "label": 0,
+      "seconds": 45
+    },
+    {
+      "id": "4912f2c7",
+      "person": "f91e1a",
+      "duration": 50.0,
+      "label": 0,
+      "seconds": 50
+    },
+    {
+      "id": "4980c407",
+      "person": "b9c3a3",
+      "duration": 22.0,
+      "label": 0,
+      "seconds": 22
+    },
+    {
+      "id": "49e445af",
+      "person": "32ca2a",
+      "duration": 58.0,
+      "label": 1,
+      "seconds": 58
+    },
+    {
+      "id": "4be10467",
+      "person": "99c11c",
+      "duration": 39.0,
+      "label": 1,
+      "seconds": 39
+    },
+    {
+      "id": "4c007a0e",
+      "person": "21d831",
+      "duration": 33.708333,
+      "label": 0,
+      "seconds": 34
+    },
+    {
+      "id": "4df72a85",
+      "person": "aed42e",
+      "duration": 21.0,
+      "label": 0,
+      "seconds": 21
+    },
+    {
+      "id": "4e26bcfa",
+      "person": "95a777",
+      "duration": 15.0,
+      "label": 0,
+      "seconds": 15
+    },
+    {
+      "id": "4f50a49c",
+      "person": "9c2e11",
+      "duration": 59.0,
+      "label": 1,
+      "seconds": 59
+    },
+    {
+      "id": "50079824",
+      "person": "e32d39",
+      "duration": 15.0,
+      "label": 1,
+      "seconds": 15
+    },
+    {
+      "id": "5046fc09",
+      "person": "09a15d",
+      "duration": 25.0,
+      "label": 0,
+      "seconds": 25
+    },
+    {
+      "id": "50de1d38",
+      "person": "718d4c",
+      "duration": 51.0,
+      "label": 1,
+      "seconds": 51
+    },
+    {
+      "id": "53f0eb14",
+      "person": "26bcd4",
+      "duration": 29.0,
+      "label": 1,
+      "seconds": 29
+    },
+    {
+      "id": "54ffcc0f",
+      "person": "a8962f",
+      "duration": 10.0,
+      "label": 0,
+      "seconds": 10
+    },
+    {
+      "id": "56b385e8",
+      "person": "2f4262",
+      "duration": 4.833008,
+      "label": 0,
+      "seconds": 5
+    },
+    {
+      "id": "57f17406",
+      "person": "737df6",
+      "duration": 23.292,
+      "label": 0,
+      "seconds": 24
+    },
+    {
+      "id": "581fe59f",
+      "person": "b9c3a3",
+      "duration": 18.0,
+      "label": 1,
+      "seconds": 18
+    },
+    {
+      "id": "58e0b5bc",
+      "person": "575c9f",
+      "duration": 1.0,
+      "label": 0,
+      "seconds": 1
+    },
+    {
+      "id": "59bd9b86",
+      "person": "5e41cb",
+      "duration": 21.0,
+      "label": 1,
+      "seconds": 21
+    },
+    {
+      "id": "5bdcb1a3",
+      "person": "ab3772",
+      "duration": 46.458008,
+      "label": 1,
+      "seconds": 47
+    },
+    {
+      "id": "5ca66df3",
+      "person": "76e5df",
+      "duration": 10.0,
+      "label": 1,
+      "seconds": 10
+    },
+    {
+      "id": "5e13e7f4",
+      "person": "0343ed",
+      "duration": 44.75,
+      "label": 1,
+      "seconds": 45
+    },
+    {
+      "id": "5f6441de",
+      "person": "e32d39",
+      "duration": 39.583008,
+      "label": 1,
+      "seconds": 40
+    },
+    {
+      "id": "5f9cafd3",
+      "person": "9d5c19",
+      "duration": 58.667,
+      "label": 0,
+      "seconds": 59
+    },
+    {
+      "id": "602e4923",
+      "person": "421de1",
+      "duration": 36.0,
+      "label": 0,
+      "seconds": 36
+    },
+    {
+      "id": "60cabc8c",
+      "person": "d243b8",
+      "duration": 27.0,
+      "label": 1,
+      "seconds": 27
+    },
+    {
+      "id": "6116dcf9",
+      "person": "e9af0c",
+      "duration": 24.625,
+      "label": 0,
+      "seconds": 25
+    },
+    {
+      "id": "64c109ea",
+      "person": "e9c413",
+      "duration": 14.166667,
+      "label": 0,
+      "seconds": 15
+    },
+    {
+      "id": "64cd9d05",
+      "person": "bdd94f",
+      "duration": 31.0,
+      "label": 0,
+      "seconds": 31
+    },
+    {
+      "id": "66868bb8",
+      "person": "aed42e",
+      "duration": 18.334,
+      "label": 0,
+      "seconds": 19
+    },
+    {
+      "id": "66aea1c3",
+      "person": "32a6fd",
+      "duration": 36.0,
+      "label": 0,
+      "seconds": 36
+    },
+    {
+      "id": "68310954",
+      "person": "a37c3f",
+      "duration": 40.0,
+      "label": 0,
+      "seconds": 40
+    },
+    {
+      "id": "68d68a77",
+      "person": "b4045f",
+      "duration": 1.708,
+      "label": 1,
+      "seconds": 2
+    },
+    {
+      "id": "68ef1aa6",
+      "person": "e32d39",
+      "duration": 27.0,
+      "label": 1,
+      "seconds": 27
+    },
+    {
+      "id": "6b95dfc0",
+      "person": "e18e15",
+      "duration": 45.0,
+      "label": 0,
+      "seconds": 45
+    },
+    {
+      "id": "6c4cdfa1",
+      "person": "dcbcf1",
+      "duration": 1.0,
+      "label": 1,
+      "seconds": 1
+    },
+    {
+      "id": "6cbc593f",
+      "person": "d243b8",
+      "duration": 41.666667,
+      "label": 1,
+      "seconds": 42
+    },
+    {
+      "id": "6ceff393",
+      "person": "d2a039",
+      "duration": 29.0,
+      "label": 0,
+      "seconds": 29
+    },
+    {
+      "id": "6dde8af9",
+      "person": "522979",
+      "duration": 32.0,
+      "label": 1,
+      "seconds": 32
+    },
+    {
+      "id": "6f1af61e",
+      "person": "44d2ab",
+      "duration": 3.0,
+      "label": 1,
+      "seconds": 3
+    },
+    {
+      "id": "70cb379f",
+      "person": "582480",
+      "duration": 51.0,
+      "label": 0,
+      "seconds": 51
+    },
+    {
+      "id": "726ecb20",
+      "person": "e2cc71",
+      "duration": 27.0,
+      "label": 0,
+      "seconds": 27
+    },
+    {
+      "id": "756ee1d8",
+      "person": "372966",
+      "duration": 30.0,
+      "label": 1,
+      "seconds": 30
+    },
+    {
+      "id": "76a2a134",
+      "person": "d38004",
+      "duration": 32.167,
+      "label": 0,
+      "seconds": 33
+    },
+    {
+      "id": "78d67ab9",
+      "person": "814ac3",
+      "duration": 31.292,
+      "label": 1,
+      "seconds": 32
+    },
+    {
+      "id": "78eb2425",
+      "person": "5e41cb",
+      "duration": 10.0,
+      "label": 0,
+      "seconds": 10
+    },
+    {
+      "id": "790446c0",
+      "person": "370b0e",
+      "duration": 27.958008,
+      "label": 0,
+      "seconds": 28
+    },
+    {
+      "id": "7b0a64db",
+      "person": "a0b2d8",
+      "duration": 52.959,
+      "label": 1,
+      "seconds": 53
+    },
+    {
+      "id": "7b812d2f",
+      "person": "29b569",
+      "duration": 5.0,
+      "label": 1,
+      "seconds": 5
+    },
+    {
+      "id": "7cbf6411",
+      "person": "f85095",
+      "duration": 33.916667,
+      "label": 1,
+      "seconds": 34
+    },
+    {
+      "id": "7d6e67aa",
+      "person": "0812c9",
+      "duration": 8.0,
+      "label": 1,
+      "seconds": 8
+    },
+    {
+      "id": "7d9c14bd",
+      "person": "403e53",
+      "duration": 5.0,
+      "label": 1,
+      "seconds": 5
+    },
+    {
+      "id": "7da5d5fa",
+      "person": "d38004",
+      "duration": 49.0,
+      "label": 1,
+      "seconds": 49
+    },
+    {
+      "id": "7ec396ce",
+      "person": "7245e8",
+      "duration": 3.25,
+      "label": 0,
+      "seconds": 4
+    },
+    {
+      "id": "7eeee485",
+      "person": "522979",
+      "duration": 36.0,
+      "label": 0,
+      "seconds": 36
+    },
+    {
+      "id": "81801c14",
+      "person": "575c9f",
+      "duration": 15.0,
+      "label": 1,
+      "seconds": 15
+    },
+    {
+      "id": "82e1e051",
+      "person": "a8780f",
+      "duration": 8.958008,
+      "label": 0,
+      "seconds": 9
+    },
+    {
+      "id": "83048e60",
+      "person": "522979",
+      "duration": 26.0,
+      "label": 0,
+      "seconds": 26
+    },
+    {
+      "id": "84005def",
+      "person": "fbcd3c",
+      "duration": 13.25,
+      "label": 0,
+      "seconds": 14
+    },
+    {
+      "id": "846232b4",
+      "person": "97a9df",
+      "duration": 40.583333,
+      "label": 1,
+      "seconds": 41
+    },
+    {
+      "id": "859a3d52",
+      "person": "0812c9",
+      "duration": 21.0,
+      "label": 1,
+      "seconds": 21
+    },
+    {
+      "id": "8a44d28f",
+      "person": "ab3772",
+      "duration": 48.5,
+      "label": 0,
+      "seconds": 49
+    },
+    {
+      "id": "8bd7d027",
+      "person": "02f6f3",
+      "duration": 19.0,
+      "label": 1,
+      "seconds": 19
+    },
+    {
+      "id": "8c636e20",
+      "person": "3f3327",
+      "duration": 43.0,
+      "label": 0,
+      "seconds": 43
+    },
+    {
+      "id": "8cb1785c",
+      "person": "9c2e11",
+      "duration": 6.0,
+      "label": 1,
+      "seconds": 6
+    },
+    {
+      "id": "8d4735c5",
+      "person": "32ca2a",
+      "duration": 32.0,
+      "label": 0,
+      "seconds": 32
+    },
+    {
+      "id": "93292aea",
+      "person": "dd5543",
+      "duration": 39.791667,
+      "label": 0,
+      "seconds": 40
+    },
+    {
+      "id": "9458eb6e",
+      "person": "338aa8",
+      "duration": 16.0,
+      "label": 0,
+      "seconds": 16
+    },
+    {
+      "id": "95e364d5",
+      "person": "e6e1cb",
+      "duration": 40.791667,
+      "label": 0,
+      "seconds": 41
+    },
+    {
+      "id": "96c4d7fb",
+      "person": "b81823",
+      "duration": 23.25,
+      "label": 0,
+      "seconds": 24
+    },
+    {
+      "id": "986eea5a",
+      "person": "aed42e",
+      "duration": 14.0,
+      "label": 0,
+      "seconds": 14
+    },
+    {
+      "id": "99673b79",
+      "person": "29b569",
+      "duration": 14.0,
+      "label": 1,
+      "seconds": 14
+    },
+    {
+      "id": "99ef4756",
+      "person": "1e2da0",
+      "duration": 38.0,
+      "label": 0,
+      "seconds": 38
+    },
+    {
+      "id": "9abc9148",
+      "person": "f57ae9",
+      "duration": 25.0,
+      "label": 0,
+      "seconds": 25
+    },
+    {
+      "id": "9d8ba4f2",
+      "person": "836166",
+      "duration": 59.5,
+      "label": 1,
+      "seconds": 60
+    },
+    {
+      "id": "a27bfa5c",
+      "person": "015136",
+      "duration": 12.0,
+      "label": 0,
+      "seconds": 12
+    },
+    {
+      "id": "a33771ee",
+      "person": "516384",
+      "duration": 10.875,
+      "label": 0,
+      "seconds": 11
+    },
+    {
+      "id": "a3e8dd1a",
+      "person": "dd74f1",
+      "duration": 31.0,
+      "label": 1,
+      "seconds": 31
+    },
+    {
+      "id": "a49d7d3c",
+      "person": "2719ff",
+      "duration": 5.458333,
+      "label": 0,
+      "seconds": 6
+    },
+    {
+      "id": "a612e141",
+      "person": "a37c3f",
+      "duration": 40.0,
+      "label": 0,
+      "seconds": 40
+    },
+    {
+      "id": "a6363a76",
+      "person": "ced9ff",
+      "duration": 41.0,
+      "label": 1,
+      "seconds": 41
+    },
+    {
+      "id": "a77eab42",
+      "person": "aed42e",
+      "duration": 10.0,
+      "label": 0,
+      "seconds": 10
+    },
+    {
+      "id": "a8951023",
+      "person": "522979",
+      "duration": 21.0,
+      "label": 0,
+      "seconds": 21
+    },
+    {
+      "id": "a97851ea",
+      "person": "d88b91",
+      "duration": 22.375,
+      "label": 1,
+      "seconds": 23
+    },
+    {
+      "id": "a9d5ecb8",
+      "person": "718d4c",
+      "duration": 55.833,
+      "label": 0,
+      "seconds": 56
+    },
+    {
+      "id": "abd730da",
+      "person": "b4045f",
+      "duration": 10.917,
+      "label": 0,
+      "seconds": 11
+    },
+    {
+      "id": "ac1e2fa0",
+      "person": "5e2c48",
+      "duration": 57.666992,
+      "label": 1,
+      "seconds": 58
+    },
+    {
+      "id": "ac51f6f8",
+      "person": "63a299",
+      "duration": 17.541667,
+      "label": 0,
+      "seconds": 18
+    },
+    {
+      "id": "acabd811",
+      "person": "d243b8",
+      "duration": 33.125,
+      "label": 1,
+      "seconds": 34
+    },
+    {
+      "id": "b027d674",
+      "person": "535c33",
+      "duration": 36.0,
+      "label": 0,
+      "seconds": 36
+    },
+    {
+      "id": "b0a23e55",
+      "person": "1e2da0",
+      "duration": 46.0,
+      "label": 1,
+      "seconds": 46
+    },
+    {
+      "id": "b15b44f7",
+      "person": "0812c9",
+      "duration": 5.0,
+      "label": 0,
+      "seconds": 5
+    },
+    {
+      "id": "b40a9e05",
+      "person": "d6d14e",
+      "duration": 40.0,
+      "label": 0,
+      "seconds": 40
+    },
+    {
+      "id": "b5dc5cfa",
+      "person": "ae7d27",
+      "duration": 33.0,
+      "label": 1,
+      "seconds": 33
+    },
+    {
+      "id": "b5ecad84",
+      "person": "e9c413",
+      "duration": 13.0,
+      "label": 1,
+      "seconds": 13
+    },
+    {
+      "id": "b7294b96",
+      "person": "5b2f02",
+      "duration": 23.792,
+      "label": 0,
+      "seconds": 24
+    },
+    {
+      "id": "b7640b78",
+      "person": "b9c3a3",
+      "duration": 31.0,
+      "label": 1,
+      "seconds": 31
+    },
+    {
+      "id": "b7f825f0",
+      "person": "50b127",
+      "duration": 56.0,
+      "label": 0,
+      "seconds": 56
+    },
+    {
+      "id": "bc6b7135",
+      "person": "f91e1a",
+      "duration": 23.833333,
+      "label": 0,
+      "seconds": 24
+    },
+    {
+      "id": "bc71ab97",
+      "person": "a5d0b2",
+      "duration": 53.0,
+      "label": 1,
+      "seconds": 53
+    },
+    {
+      "id": "bd8987be",
+      "person": "5e41cb",
+      "duration": 47.0,
+      "label": 0,
+      "seconds": 47
+    },
+    {
+      "id": "bdac7177",
+      "person": "0343ed",
+      "duration": 38.666667,
+      "label": 0,
+      "seconds": 39
+    },
+    {
+      "id": "be227bd3",
+      "person": "e18e15",
+      "duration": 27.0,
+      "label": 1,
+      "seconds": 27
+    },
+    {
+      "id": "beb1949a",
+      "person": "1e2da0",
+      "duration": 14.416667,
+      "label": 1,
+      "seconds": 15
+    },
+    {
+      "id": "bf2be98c",
+      "person": "1e2da0",
+      "duration": 25.458,
+      "label": 1,
+      "seconds": 26
+    },
+    {
+      "id": "c2503c48",
+      "person": "361c51",
+      "duration": 5.0,
+      "label": 0,
+      "seconds": 5
+    },
+    {
+      "id": "c43f865d",
+      "person": "227e90",
+      "duration": 50.708984,
+      "label": 1,
+      "seconds": 51
+    },
+    {
+      "id": "c49a6b7b",
+      "person": "6b787c",
+      "duration": 45.0,
+      "label": 1,
+      "seconds": 45
+    },
+    {
+      "id": "c4dcdbc7",
+      "person": "def74c",
+      "duration": 15.083333,
+      "label": 1,
+      "seconds": 16
+    },
+    {
+      "id": "c56766a8",
+      "person": "9c2e11",
+      "duration": 14.0,
+      "label": 1,
+      "seconds": 14
+    },
+    {
+      "id": "c6def256",
+      "person": "5dd3e7",
+      "duration": 20.541667,
+      "label": 0,
+      "seconds": 21
+    },
+    {
+      "id": "c7af4a91",
+      "person": "0c99c2",
+      "duration": 46.875,
+      "label": 1,
+      "seconds": 47
+    },
+    {
+      "id": "c7e9f6d6",
+      "person": "e2cc71",
+      "duration": 35.0,
+      "label": 1,
+      "seconds": 35
+    },
+    {
+      "id": "c85c8145",
+      "person": "e2cc71",
+      "duration": 32.916667,
+      "label": 1,
+      "seconds": 33
+    },
+    {
+      "id": "c95ebb10",
+      "person": "d243b8",
+      "duration": 48.041667,
+      "label": 1,
+      "seconds": 49
+    },
+    {
+      "id": "cf8d5d5d",
+      "person": "836166",
+      "duration": 50.541667,
+      "label": 1,
+      "seconds": 51
+    },
+    {
+      "id": "d12d3213",
+      "person": "93dbdf",
+      "duration": 11.0,
+      "label": 0,
+      "seconds": 11
+    },
+    {
+      "id": "d1667439",
+      "person": "361c51",
+      "duration": 13.0,
+      "label": 1,
+      "seconds": 13
+    },
+    {
+      "id": "d2182d70",
+      "person": "370b0e",
+      "duration": 41.75,
+      "label": 1,
+      "seconds": 42
+    },
+    {
+      "id": "d21cdb92",
+      "person": "50240a",
+      "duration": 58.0,
+      "label": 0,
+      "seconds": 58
+    },
+    {
+      "id": "d25a0514",
+      "person": "7bafb0",
+      "duration": 27.0,
+      "label": 0,
+      "seconds": 27
+    },
+    {
+      "id": "d25a2960",
+      "person": "920c33",
+      "duration": 46.0,
+      "label": 0,
+      "seconds": 46
+    },
+    {
+      "id": "d29d9b07",
+      "person": "ced9ff",
+      "duration": 26.0,
+      "label": 0,
+      "seconds": 26
+    },
+    {
+      "id": "d3e98023",
+      "person": "0f8851",
+      "duration": 8.0,
+      "label": 1,
+      "seconds": 8
+    },
+    {
+      "id": "d41f8dde",
+      "person": "6930e2",
+      "duration": 60.0,
+      "label": 1,
+      "seconds": 60
+    },
+    {
+      "id": "d75b2ba8",
+      "person": "e9af0c",
+      "duration": 21.417,
+      "label": 1,
+      "seconds": 22
+    },
+    {
+      "id": "d7790682",
+      "person": "6412f6",
+      "duration": 27.0,
+      "label": 0,
+      "seconds": 27
+    },
+    {
+      "id": "d7bab167",
+      "person": "7245e8",
+      "duration": 10.0,
+      "label": 1,
+      "seconds": 10
+    },
+    {
+      "id": "d923313b",
+      "person": "32ca2a",
+      "duration": 33.667,
+      "label": 1,
+      "seconds": 34
+    },
+    {
+      "id": "d9f3b32b",
+      "person": "7618cb",
+      "duration": 32.625,
+      "label": 1,
+      "seconds": 33
+    },
+    {
+      "id": "da08450c",
+      "person": "e2cc71",
+      "duration": 36.0,
+      "label": 1,
+      "seconds": 36
+    },
+    {
+      "id": "dae3be4e",
+      "person": "e32d39",
+      "duration": 24.0,
+      "label": 0,
+      "seconds": 24
+    },
+    {
+      "id": "dc5c7b0a",
+      "person": "5e41cb",
+      "duration": 18.0,
+      "label": 0,
+      "seconds": 18
+    },
+    {
+      "id": "dc5e2629",
+      "person": "f91e1a",
+      "duration": 40.0,
+      "label": 0,
+      "seconds": 40
+    },
+    {
+      "id": "dd6de679",
+      "person": "d2a039",
+      "duration": 55.0,
+      "label": 1,
+      "seconds": 55
+    },
+    {
+      "id": "e02fd83d",
+      "person": "d2a039",
+      "duration": 49.25,
+      "label": 0,
+      "seconds": 50
+    },
+    {
+      "id": "e0ad26f9",
+      "person": "f91e1a",
+      "duration": 24.0,
+      "label": 0,
+      "seconds": 24
+    },
+    {
+      "id": "e0b7769c",
+      "person": "1849a3",
+      "duration": 29.958008,
+      "label": 0,
+      "seconds": 30
+    },
+    {
+      "id": "e14b4e5e",
+      "person": "8fdd3d",
+      "duration": 12.208008,
+      "label": 0,
+      "seconds": 13
+    },
+    {
+      "id": "e16342b8",
+      "person": "338aa8",
+      "duration": 16.0,
+      "label": 0,
+      "seconds": 16
+    },
+    {
+      "id": "e3c48024",
+      "person": "a0b2d8",
+      "duration": 25.875,
+      "label": 0,
+      "seconds": 26
+    },
+    {
+      "id": "e4122b2d",
+      "person": "f23088",
+      "duration": 22.0,
+      "label": 0,
+      "seconds": 22
+    },
+    {
+      "id": "e537dc0a",
+      "person": "294fc7",
+      "duration": 6.0,
+      "label": 1,
+      "seconds": 6
+    },
+    {
+      "id": "e53cc046",
+      "person": "116c4a",
+      "duration": 30.333008,
+      "label": 0,
+      "seconds": 31
+    },
+    {
+      "id": "e5f3fecf",
+      "person": "32ca2a",
+      "duration": 29.0,
+      "label": 1,
+      "seconds": 29
+    },
+    {
+      "id": "e74495f4",
+      "person": "50b127",
+      "duration": 13.0,
+      "label": 1,
+      "seconds": 13
+    },
+    {
+      "id": "e88d3cce",
+      "person": "7245e8",
+      "duration": 35.834,
+      "label": 0,
+      "seconds": 36
+    },
+    {
+      "id": "e98aa5fc",
+      "person": "1e9ad9",
+      "duration": 3.0,
+      "label": 0,
+      "seconds": 3
+    },
+    {
+      "id": "ea2186dd",
+      "person": "fa8093",
+      "duration": 37.375,
+      "label": 0,
+      "seconds": 38
+    },
+    {
+      "id": "ead014a5",
+      "person": "8926d5",
+      "duration": 3.0,
+      "label": 1,
+      "seconds": 3
+    },
+    {
+      "id": "ecc260de",
+      "person": "f23088",
+      "duration": 38.375,
+      "label": 1,
+      "seconds": 39
+    },
+    {
+      "id": "ecce31b4",
+      "person": "4d2587",
+      "duration": 22.0,
+      "label": 1,
+      "seconds": 22
+    },
+    {
+      "id": "ef63c029",
+      "person": "420110",
+      "duration": 34.458333,
+      "label": 0,
+      "seconds": 35
+    },
+    {
+      "id": "f26dc2ce",
+      "person": "a5d0b2",
+      "duration": 33.0,
+      "label": 0,
+      "seconds": 33
+    },
+    {
+      "id": "f2e8ec1d",
+      "person": "fa979e",
+      "duration": 39.0,
+      "label": 0,
+      "seconds": 39
+    },
+    {
+      "id": "f35f289f",
+      "person": "e32d39",
+      "duration": 9.0,
+      "label": 0,
+      "seconds": 9
+    },
+    {
+      "id": "f4639118",
+      "person": "e32d39",
+      "duration": 30.0,
+      "label": 0,
+      "seconds": 30
+    },
+    {
+      "id": "f466bda3",
+      "person": "71ee2a",
+      "duration": 46.791667,
+      "label": 0,
+      "seconds": 47
+    },
+    {
+      "id": "f4b8f73e",
+      "person": "926a47",
+      "duration": 9.0,
+      "label": 0,
+      "seconds": 9
+    },
+    {
+      "id": "f55b0c69",
+      "person": "50b127",
+      "duration": 16.0,
+      "label": 0,
+      "seconds": 16
+    },
+    {
+      "id": "f568ddaf",
+      "person": "6d7857",
+      "duration": 18.208333,
+      "label": 0,
+      "seconds": 19
+    },
+    {
+      "id": "f747d3b3",
+      "person": "d5c6cc",
+      "duration": 38.0,
+      "label": 0,
+      "seconds": 38
+    },
+    {
+      "id": "f8ae625e",
+      "person": "6db5de",
+      "duration": 3.0,
+      "label": 1,
+      "seconds": 3
+    },
+    {
+      "id": "f98f1e5e",
+      "person": "d5cb52",
+      "duration": 39.0,
+      "label": 1,
+      "seconds": 39
+    },
+    {
+      "id": "f9b0d999",
+      "person": "fa8093",
+      "duration": 7.667,
+      "label": 0,
+      "seconds": 8
+    },
+    {
+      "id": "fb0fe518",
+      "person": "abd1c1",
+      "duration": 27.0,
+      "label": 1,
+      "seconds": 27
+    },
+    {
+      "id": "fb70bae5",
+      "person": "e32d39",
+      "duration": 59.0,
+      "label": 1,
+      "seconds": 59
+    },
+    {
+      "id": "fd2bc8a0",
+      "person": "dd5543",
+      "duration": 43.0,
+      "label": 0,
+      "seconds": 43
+    }
+  ],
+  "model_source_commit": "b7c1d3ba6d908ad85c8e5323bc43fd6d2abbf904"
+}
